@@ -4,6 +4,12 @@
 
 **[下载最新版](https://github.com/OrangeSnowKnight/8051-Simulator/releases/latest)**　·　[点亮第一盏灯](#点亮第一盏灯)　·　[反馈问题](https://github.com/OrangeSnowKnight/8051-Simulator/issues)　·　[English](#english)
 
+> 🌐 **Multilingual support at 51 stars**
+>
+> The simulator currently uses Simplified Chinese. Once this project passes 50 GitHub stars, I’ll add a language switcher with English and more languages. [Which language would you like to see?](https://github.com/OrangeSnowKnight/8051-Simulator/issues)
+>
+> **第 51 颗星，解锁多语言计划！** 目前模拟器界面为简体中文。仓库 Star 突破 50 后，我会加入语言切换功能，支持英语和更多语言。欢迎在 [Issues](https://github.com/OrangeSnowKnight/8051-Simulator/issues) 留言告诉我，你最想用哪种语言。
+
 ![芯片工坊运行画面，左侧是 C 代码，中间是 STC89C52 三维开发板，右侧显示 D1 对应的 P2.0 引脚状态](docs/board.jpg)
 
 ## 点亮第一盏灯
